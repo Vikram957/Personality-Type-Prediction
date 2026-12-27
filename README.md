@@ -155,8 +155,6 @@ These files are loaded by the Streamlit application to generate predictions.
 
 ## Application Preview
 
-Add screenshots of your Streamlit application here.
-
 ![Personality Prediction Application](personality_pred_project/personality_Github.png)
 ![Personality Prediction Application](personality_pred_project/personality2.png)
 
